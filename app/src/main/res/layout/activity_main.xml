@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg">
+
+    <!-- aqui é modo imagem -->
+    <com.leitorpdf.mobile.PageImageView
+        android:id="@+id/pageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- aqui é modo imagem, rolando -->
+    <com.leitorpdf.mobile.ScrollPagesView
+        android:id="@+id/scrollPages"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- aqui é modo texto -->
+    <ScrollView
+        android:id="@+id/textScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingTop="64dp"
+        android:paddingBottom="72dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:lineSpacingMultiplier="1.4"
+            android:padding="20dp"
+            android:textColor="@color/text_color"
+            android:textSize="20sp" />
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/emptyHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:padding="32dp"
+        android:text="Abrindo…"
+        android:textColor="@color/text_color"
+        android:textSize="18sp" />
+
+    <ProgressBar
+        android:id="@+id/progress"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <!-- Barra superior -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="@color/bar_bg"
+        android:orientation="horizontal"
+        android:padding="2dp">
+
+        <Button
+            android:id="@+id/btnOpen"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:textSize="13sp"
+            android:text="Voltar"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnText"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:textSize="13sp"
+            android:text="Texto"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnSmaller"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:textSize="13sp"
+            android:text="A−"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnBigger"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:textSize="13sp"
+            android:text="A+"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnTheme"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:textSize="13sp"
+            android:text="Tema"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnVoice"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:textSize="13sp"
+            android:text="Voz"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnNav"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:text="Rolar"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Barra inferior -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/bar_bg"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="2dp">
+
+        <Button
+            android:id="@+id/btnPrev"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:text="◀"
+            android:textColor="@color/bar_text" />
+
+        <TextView
+            android:id="@+id/tvPage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:background="?android:attr/selectableItemBackground"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="— / —"
+            android:textColor="@color/bar_text"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnNext"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:text="▶"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnPlay"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.6"
+            android:minWidth="0dp"
+            android:text="▶ Ler"
+            android:textAllCaps="false"
+            android:textColor="@color/bar_text" />
+
+        <Button
+            android:id="@+id/btnStop"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:text="⏹"
+            android:textColor="@color/bar_text" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Leitor -->
+    <color name="page_bg">#121212</color>
+    <color name="text_color">#E6E6E6</color>
+    <color name="bar_bg">#E6000000</color>
+    <color name="bar_text">#FFFFFF</color>
+
+    <!-- Início e Biblioteca -->
+    <color name="home_bg">#0B0E14</color>
+    <color name="card_bg">#161B26</color>
+    <color name="home_text">#EEF2F8</color>
+    <color name="muted">#9AA4B2</color>
+    <color name="brand">#5B9BFF</color>
+    <color name="placeholder">#252C3A</color>
+</resources>
