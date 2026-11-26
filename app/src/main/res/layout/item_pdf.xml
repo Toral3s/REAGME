@@ -12,7 +12,8 @@
         android:layout_width="148dp"
         android:layout_height="208dp"
         android:background="@drawable/bg_cover"
-        android:clipToOutline="true">
+        android:clipToOutline="true"
+        android:elevation="3dp">
 
         <ImageView
             android:id="@+id/cover"
@@ -26,6 +27,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
+            android:letterSpacing="0.1"
             android:text="PDF"
             android:textColor="@color/muted"
             android:textSize="20sp"
@@ -36,10 +38,11 @@
         android:id="@+id/title"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="6dp"
+        android:layout_marginTop="10dp"
         android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
         android:maxLines="2"
-        android:paddingHorizontal="2dp"
+        android:paddingHorizontal="4dp"
         android:textColor="@color/home_text"
         android:textSize="13sp" />
 </LinearLayout>

@@ -34,7 +34,8 @@
             android:layout_height="wrap_content"
             android:fontFamily="serif"
             android:lineSpacingMultiplier="1.4"
-            android:padding="20dp"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="20dp"
             android:textColor="@color/text_color"
             android:textSize="20sp" />
     </ScrollView>
@@ -64,9 +65,11 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="top"
-        android:background="@color/bar_bg"
+        android:background="@drawable/bg_bar_top"
         android:orientation="horizontal"
-        android:padding="2dp">
+        android:paddingHorizontal="6dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="10dp">
 
         <Button
             android:id="@+id/btnOpen"
@@ -159,10 +162,12 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom"
-        android:background="@color/bar_bg"
+        android:background="@drawable/bg_bar_bottom"
         android:gravity="center_vertical"
         android:orientation="horizontal"
-        android:padding="2dp">
+        android:paddingHorizontal="6dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="6dp">
 
         <Button
             android:id="@+id/btnPrev"
@@ -178,13 +183,15 @@
             android:id="@+id/tvPage"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginHorizontal="6dp"
             android:layout_weight="2"
-            android:background="?android:attr/selectableItemBackground"
+            android:background="@drawable/bg_bar_page"
             android:gravity="center"
-            android:padding="12dp"
+            android:padding="10dp"
             android:text="— / —"
             android:textColor="@color/bar_text"
-            android:textSize="16sp" />
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <Button
             android:id="@+id/btnNext"
@@ -201,11 +208,15 @@
             style="?android:attr/borderlessButtonStyle"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp"
             android:layout_weight="1.6"
+            android:background="@drawable/bg_bar_play"
             android:minWidth="0dp"
+            android:minHeight="44dp"
             android:text="▶ Ler"
             android:textAllCaps="false"
-            android:textColor="@color/bar_text" />
+            android:textColor="@color/bar_text"
+            android:textStyle="bold" />
 
         <Button
             android:id="@+id/btnStop"

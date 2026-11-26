@@ -13,4 +13,10 @@
     <color name="muted">#5B6573</color>
     <color name="brand">#0A5BFF</color>
     <color name="placeholder">#DCE3EF</color>
+
+    <!-- Tons de apoio (mesma família do azul da marca) -->
+    <color name="brand_soft">#E6EEFF</color>
+    <color name="on_brand">#FFFFFF</color>
+    <color name="stroke">#E3E9F4</color>
+    <color name="ripple">#220A5BFF</color>
 </resources>
